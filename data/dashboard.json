@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-30T16:27:55+08:00",
+  "generated_at": "2026-12-30T16:28:21+08:00",
   "timezone": "Asia/Taipei",
   "meta": {
     "rate_unit": "percent (0-100)",
@@ -42,8 +42,8 @@
         "entry": 3573.42,
         "sl": 3623.5159976240343,
         "initial_sl": 3623.5159976240343,
-        "tp": 3373.036009503863,
-        "planned_rr": 4,
+        "tp": 3395,
+        "planned_rr": 3.5616,
         "opened_at": "2026-12-30T14:30:00+08:00",
         "current_price": 3565.69,
         "floating_r": 0.1543
