@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-30T16:17:15+08:00",
+  "generated_at": "2026-12-30T16:27:55+08:00",
   "timezone": "Asia/Taipei",
   "meta": {
     "rate_unit": "percent (0-100)",
@@ -139,9 +139,9 @@
       "best": 1.4,
       "worst": -1.0,
       "profit_factor": 1.131,
-      "open_count": 5,
+      "open_count": 6,
       "planned_count": 1,
-      "total_count": 17
+      "total_count": 18
     },
     "open": [
       {
@@ -313,6 +313,46 @@
           "gap_up_session_volatility",
           "22_17_demand_zone_top_at_2_9R",
           "tight_sl_just_above_wick_for_higher_rr_by_choice"
+        ]
+      },
+      {
+        "key": "17-XPTUSD",
+        "id": 17,
+        "symbol": "XPTUSD",
+        "alias": "XPT",
+        "market": "Commodity (Platinum)",
+        "direction": "short",
+        "timeframe": "4H/1D/15m",
+        "session": "London",
+        "entry": 1392,
+        "sl": 1433.5,
+        "tp": 1304.4,
+        "tp1": null,
+        "tp2": null,
+        "tp_full": null,
+        "planned_rr": 2.11,
+        "result_r": null,
+        "outcome": "open",
+        "status": "open",
+        "opened": "2026-12-30T16:23:00+08:00",
+        "closed": null,
+        "setup_notes": "倫敦盤做空：大級別下跌趨勢、小級別上漲趨勢。畫出供需區間後，價格向上假突破並掃蕩，同時形成 4H Bearish IFVG；等回踩 IFVG，小級別再掃一次小高點並發生結構轉換後進場做空。SL 1433.50 守 4H IFVG 上方，目標下方 DOL 1304.40（約 2.1R）；更下方 1265.64 為大級別低點。",
+        "close_notes": null,
+        "tags": [
+          "htf_downtrend",
+          "ltf_uptrend_counter",
+          "supply_demand_zone",
+          "false_breakout",
+          "liquidity_sweep",
+          "4h_bearish_ifvg",
+          "ltf_sweep_minor_high",
+          "choch_mss",
+          "dol_target"
+        ],
+        "review_flags": [
+          "counter_ltf_trend_entry",
+          "sl_below_sweep_wick_high_~1450",
+          "1437_60_level_just_above_sl"
         ]
       }
     ],
