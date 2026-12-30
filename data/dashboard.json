@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-31T01:01:57+08:00",
+  "generated_at": "2026-12-31T01:05:50+08:00",
   "timezone": "Asia/Taipei",
   "meta": {
     "rate_unit": "percent (0-100)",
@@ -128,18 +128,18 @@
   },
   "journal": {
     "summary": {
-      "closed_count": 12,
+      "closed_count": 13,
       "wins": 5,
       "breakeven": 3,
-      "losses": 4,
-      "win_rate_excl_be": 55.56,
-      "win_rate_incl_be": 41.67,
-      "total_r": 2.94,
-      "avg_r": 0.245,
+      "losses": 5,
+      "win_rate_excl_be": 50.0,
+      "win_rate_incl_be": 38.46,
+      "total_r": 2.4,
+      "avg_r": 0.1846,
       "best": 2.6,
       "worst": -1.0,
-      "profit_factor": 2.131,
-      "open_count": 5,
+      "profit_factor": 1.764,
+      "open_count": 4,
       "planned_count": 1,
       "total_count": 18
     },
@@ -240,43 +240,6 @@
         "review_flags": [
           "sharp_post_sweep_rebound_to_42_07",
           "intermediate_low_31_63_at_2_10R_before_29_60_dol"
-        ]
-      },
-      {
-        "key": "16-IONQ",
-        "id": 16,
-        "symbol": "IONQ",
-        "alias": "IONQ",
-        "market": "US Equity (NYSE)",
-        "direction": "short",
-        "timeframe": "1D/4H/4H",
-        "session": "NYPM",
-        "entry": 32.01,
-        "sl": 35.35,
-        "tp": 20.29,
-        "tp1": null,
-        "tp2": null,
-        "tp_full": null,
-        "planned_rr": 3.51,
-        "result_r": null,
-        "outcome": "open",
-        "status": "open",
-        "opened": "2026-12-30T02:25:00+08:00",
-        "closed": null,
-        "setup_notes": "美盤下午盤 4H 做空：大級別在 32–35.35 灰框壓力區向上假突破、掃蕩前高（Sweep），今天跳空上來後收出 4H 空頭信號 K 再進場。SL 35.35 守灰框上緣，途中 22.17 為下方大級別需求區上緣，最終目標 20.29（3.5R）。 使用者補充：為了拼高盈虧比，SL 刻意守在針尖稍上方。",
-        "close_notes": null,
-        "tags": [
-          "htf_false_breakout",
-          "liquidity_sweep",
-          "gap_up_fade",
-          "4h_signal_candle",
-          "sr_zone",
-          "htf_demand_zone_target"
-        ],
-        "review_flags": [
-          "gap_up_session_volatility",
-          "22_17_demand_zone_top_at_2_9R",
-          "tight_sl_just_above_wick_for_higher_rr_by_choice"
         ]
       },
       {
@@ -740,6 +703,43 @@
           "ltf_ema_tangle_choppy",
           "bot_v22_also_monitors_btc_compare"
         ]
+      },
+      {
+        "key": "16-IONQ",
+        "id": 16,
+        "symbol": "IONQ",
+        "alias": "IONQ",
+        "market": "US Equity (NYSE)",
+        "direction": "short",
+        "timeframe": "1D/4H/4H",
+        "session": "NYPM",
+        "entry": 32.01,
+        "sl": 35.35,
+        "tp": 20.29,
+        "tp1": null,
+        "tp2": null,
+        "tp_full": null,
+        "planned_rr": 3.51,
+        "result_r": -0.54,
+        "outcome": "loss_early_exit",
+        "status": "closed",
+        "opened": "2026-12-30T02:25:00+08:00",
+        "closed": "2026-12-31T01:05:00+08:00",
+        "setup_notes": "美盤下午盤 4H 做空：大級別在 32–35.35 灰框壓力區向上假突破、掃蕩前高（Sweep），今天跳空上來後收出 4H 空頭信號 K 再進場。SL 35.35 守灰框上緣，途中 22.17 為下方大級別需求區上緣，最終目標 20.29（3.5R）。 使用者補充：為了拼高盈虧比，SL 刻意守在針尖稍上方。",
+        "close_notes": "走勢不順、沒有走出 CRT 型態，手動提前平倉 -0.54R。",
+        "tags": [
+          "htf_false_breakout",
+          "liquidity_sweep",
+          "gap_up_fade",
+          "4h_signal_candle",
+          "sr_zone",
+          "htf_demand_zone_target"
+        ],
+        "review_flags": [
+          "gap_up_session_volatility",
+          "22_17_demand_zone_top_at_2_9R",
+          "tight_sl_just_above_wick_for_higher_rr_by_choice"
+        ]
       }
     ],
     "planned": [
@@ -893,6 +893,15 @@
         "time": "2026-12-30T10:31:00+08:00",
         "result_r": 1,
         "cumulative_r": 2.94
+      },
+      {
+        "index": 13,
+        "key": "16-IONQ",
+        "id": 16,
+        "symbol": "IONQ",
+        "time": "2026-12-31T01:05:00+08:00",
+        "result_r": -0.54,
+        "cumulative_r": 2.4
       }
     ],
     "stats_by_session": [
@@ -968,17 +977,17 @@
       },
       {
         "session": "NYPM",
-        "closed_count": 2,
+        "closed_count": 3,
         "wins": 1,
         "breakeven": 0,
-        "losses": 1,
-        "win_rate_excl_be": 50.0,
-        "win_rate_incl_be": 50.0,
-        "total_r": 1.6,
-        "avg_r": 0.8,
+        "losses": 2,
+        "win_rate_excl_be": 33.33,
+        "win_rate_incl_be": 33.33,
+        "total_r": 1.06,
+        "avg_r": 0.3533,
         "best": 2.6,
         "worst": -1.0,
-        "profit_factor": 2.6
+        "profit_factor": 1.688
       }
     ],
     "stats_by_direction": [
@@ -998,17 +1007,17 @@
       },
       {
         "direction": "short",
-        "closed_count": 7,
+        "closed_count": 8,
         "wins": 4,
         "breakeven": 2,
-        "losses": 1,
-        "win_rate_excl_be": 80.0,
-        "win_rate_incl_be": 57.14,
-        "total_r": 1.94,
-        "avg_r": 0.2771,
+        "losses": 2,
+        "win_rate_excl_be": 66.67,
+        "win_rate_incl_be": 50.0,
+        "total_r": 1.4,
+        "avg_r": 0.175,
         "best": 1.4,
         "worst": -1.0,
-        "profit_factor": 2.94
+        "profit_factor": 1.909
       }
     ]
   }
