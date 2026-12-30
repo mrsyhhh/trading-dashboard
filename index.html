@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Trading Dashboard</title>
+</head>
+<body>
+<h1>Trading dashboard coming soon</h1>
+<p id="updated"></p>
+<script>
+fetch("data/dashboard.json", {cache: "no-store"})
+  .then(r => { if (!r.ok) throw new Error(r.status); return r.json(); })
+  .then(d => { document.getElementById("updated").textContent = "Last updated: " + d.generated_at; })
+  .catch(() => { document.getElementById("updated").textContent = "Dashboard data is not available yet."; });
+<\/script>
+</body>
+</html>
