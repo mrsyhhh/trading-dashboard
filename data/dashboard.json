@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-30T14:23:04+08:00",
+  "generated_at": "2026-12-30T14:33:37+08:00",
   "timezone": "Asia/Taipei",
   "meta": {
     "rate_unit": "percent (0-100)",
@@ -33,7 +33,7 @@
     "weekly_r": -1.046,
     "weekly_limit_r": -4,
     "max_open": 5,
-    "last_scan": "2026-12-30T14:23:02+08:00",
+    "last_scan": "2026-12-30T14:33:36+08:00",
     "open_positions": [],
     "closed_list": [
       {
@@ -63,31 +63,31 @@
     "market": [
       {
         "symbol": "NQ1!",
-        "price": 27874.03,
+        "price": 27870.75,
         "trend_4h": "bearish",
         "trend_1h": "bearish"
       },
       {
         "symbol": "BTC",
-        "price": 48677.4,
+        "price": 48737.2,
         "trend_4h": "bearish",
         "trend_1h": "bullish"
       },
       {
         "symbol": "XAU",
-        "price": 3575.13,
+        "price": 3577.39,
         "trend_4h": "bearish",
         "trend_1h": "bearish"
       },
       {
         "symbol": "XAG",
-        "price": 41.67,
+        "price": 41.78,
         "trend_4h": "bearish",
         "trend_1h": "bearish"
       },
       {
         "symbol": "HYPE",
-        "price": 65.812,
+        "price": 65.952,
         "trend_4h": "bearish",
         "trend_1h": "bearish"
       }
