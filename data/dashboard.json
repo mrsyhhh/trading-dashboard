@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-31T02:24:05+08:00",
+  "generated_at": "2026-12-31T02:32:59+08:00",
   "timezone": "Asia/Taipei",
   "meta": {
     "rate_unit": "percent (0-100)",
@@ -128,18 +128,18 @@
   },
   "journal": {
     "summary": {
-      "closed_count": 13,
-      "wins": 5,
+      "closed_count": 14,
+      "wins": 6,
       "breakeven": 3,
       "losses": 5,
-      "win_rate_excl_be": 50.0,
-      "win_rate_incl_be": 38.46,
-      "total_r": 2.4,
-      "avg_r": 0.1846,
+      "win_rate_excl_be": 54.55,
+      "win_rate_incl_be": 42.86,
+      "total_r": 2.6,
+      "avg_r": 0.1857,
       "best": 2.6,
       "worst": -1.0,
-      "profit_factor": 1.764,
-      "open_count": 4,
+      "profit_factor": 1.828,
+      "open_count": 3,
       "planned_count": 1,
       "total_count": 18
     },
@@ -240,46 +240,6 @@
         "review_flags": [
           "sharp_post_sweep_rebound_to_42_07",
           "intermediate_low_31_63_at_2_10R_before_29_60_dol"
-        ]
-      },
-      {
-        "key": "17-XPTUSD",
-        "id": 17,
-        "symbol": "XPTUSD",
-        "alias": "XPT",
-        "market": "Commodity (Platinum)",
-        "direction": "short",
-        "timeframe": "4H/1D/15m",
-        "session": "London",
-        "entry": 1392,
-        "sl": 1433.5,
-        "tp": 1304.4,
-        "tp1": null,
-        "tp2": null,
-        "tp_full": null,
-        "planned_rr": 2.11,
-        "result_r": null,
-        "outcome": "open",
-        "status": "open",
-        "opened": "2026-12-30T16:23:00+08:00",
-        "closed": null,
-        "setup_notes": "倫敦盤做空：大級別下跌趨勢、小級別上漲趨勢。畫出供需區間後，價格向上假突破並掃蕩，同時形成 4H Bearish IFVG；等回踩 IFVG，小級別再掃一次小高點並發生結構轉換後進場做空。SL 1433.50 守 4H IFVG 上方，目標下方 DOL 1304.40（約 2.1R）；更下方 1265.64 為大級別低點。",
-        "close_notes": null,
-        "tags": [
-          "htf_downtrend",
-          "ltf_uptrend_counter",
-          "supply_demand_zone",
-          "false_breakout",
-          "liquidity_sweep",
-          "4h_bearish_ifvg",
-          "ltf_sweep_minor_high",
-          "choch_mss",
-          "dol_target"
-        ],
-        "review_flags": [
-          "counter_ltf_trend_entry",
-          "sl_below_sweep_wick_high_~1450",
-          "1437_60_level_just_above_sl"
         ]
       }
     ],
@@ -740,6 +700,46 @@
           "22_17_demand_zone_top_at_2_9R",
           "tight_sl_just_above_wick_for_higher_rr_by_choice"
         ]
+      },
+      {
+        "key": "17-XPTUSD",
+        "id": 17,
+        "symbol": "XPTUSD",
+        "alias": "XPT",
+        "market": "Commodity (Platinum)",
+        "direction": "short",
+        "timeframe": "4H/1D/15m",
+        "session": "London",
+        "entry": 1392,
+        "sl": 1433.5,
+        "tp": 1304.4,
+        "tp1": null,
+        "tp2": null,
+        "tp_full": null,
+        "planned_rr": 2.11,
+        "result_r": 0.2,
+        "outcome": "closed_win_manual",
+        "status": "closed",
+        "opened": "2026-12-30T16:23:00+08:00",
+        "closed": "2026-12-31T02:32:00+08:00",
+        "setup_notes": "倫敦盤做空：大級別下跌趨勢、小級別上漲趨勢。畫出供需區間後，價格向上假突破並掃蕩，同時形成 4H Bearish IFVG；等回踩 IFVG，小級別再掃一次小高點並發生結構轉換後進場做空。SL 1433.50 守 4H IFVG 上方，目標下方 DOL 1304.40（約 2.1R）；更下方 1265.64 為大級別低點。",
+        "close_notes": "手動平倉 +0.2R。",
+        "tags": [
+          "htf_downtrend",
+          "ltf_uptrend_counter",
+          "supply_demand_zone",
+          "false_breakout",
+          "liquidity_sweep",
+          "4h_bearish_ifvg",
+          "ltf_sweep_minor_high",
+          "choch_mss",
+          "dol_target"
+        ],
+        "review_flags": [
+          "counter_ltf_trend_entry",
+          "sl_below_sweep_wick_high_~1450",
+          "1437_60_level_just_above_sl"
+        ]
       }
     ],
     "planned": [
@@ -902,6 +902,15 @@
         "time": "2026-12-31T01:05:00+08:00",
         "result_r": -0.54,
         "cumulative_r": 2.4
+      },
+      {
+        "index": 14,
+        "key": "17-XPTUSD",
+        "id": 17,
+        "symbol": "XPTUSD",
+        "time": "2026-12-31T02:32:00+08:00",
+        "result_r": 0.2,
+        "cumulative_r": 2.6
       }
     ],
     "stats_by_session": [
@@ -963,14 +972,14 @@
       },
       {
         "session": "London",
-        "closed_count": 2,
-        "wins": 2,
+        "closed_count": 3,
+        "wins": 3,
         "breakeven": 0,
         "losses": 0,
         "win_rate_excl_be": 100.0,
         "win_rate_incl_be": 100.0,
-        "total_r": 1.2,
-        "avg_r": 0.6,
+        "total_r": 1.4,
+        "avg_r": 0.4667,
         "best": 1.0,
         "worst": 0.2,
         "profit_factor": null
@@ -1007,17 +1016,17 @@
       },
       {
         "direction": "short",
-        "closed_count": 8,
-        "wins": 4,
+        "closed_count": 9,
+        "wins": 5,
         "breakeven": 2,
         "losses": 2,
-        "win_rate_excl_be": 66.67,
-        "win_rate_incl_be": 50.0,
-        "total_r": 1.4,
-        "avg_r": 0.175,
+        "win_rate_excl_be": 71.43,
+        "win_rate_incl_be": 55.56,
+        "total_r": 1.6,
+        "avg_r": 0.1778,
         "best": 1.4,
         "worst": -1.0,
-        "profit_factor": 1.909
+        "profit_factor": 2.039
       }
     ]
   }
