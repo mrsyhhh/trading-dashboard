@@ -1,18 +1,54 @@
 <!doctype html>
-<html lang="en">
+<html lang="zh-Hant">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Trading Dashboard</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#07090c">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <title>交易儀表板</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600;700&family=Noto+Sans+TC:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.7/dist/chart.umd.min.js" defer></script>
+  <script src="app.js" defer></script>
 </head>
 <body>
-<h1>Trading dashboard coming soon</h1>
-<p id="updated"></p>
-<script>
-fetch("data/dashboard.json", {cache: "no-store"})
-  .then(r => { if (!r.ok) throw new Error(r.status); return r.json(); })
-  .then(d => { document.getElementById("updated").textContent = "Last updated: " + d.generated_at; })
-  .catch(() => { document.getElementById("updated").textContent = "Dashboard data is not available yet."; });
-</script>
+  <div class="app">
+    <header class="topbar">
+      <div class="topbar-main">
+        <div class="brand">
+          <span class="brand-mark" aria-hidden="true"></span>
+          <div>
+            <h1>交易儀表板</h1>
+            <p class="brand-sub">GitHub Pages · 資料每 60 秒自動更新</p>
+          </div>
+        </div>
+        <div class="updated" id="updated-block">
+          <div><span class="k">資料產生</span> <span class="mono" id="generated-at">—</span></div>
+          <div><span class="k">Bot 掃描</span> <span class="mono" id="last-scan">—</span></div>
+          <div class="muted" id="refresh-status">載入中…</div>
+        </div>
+      </div>
+      <nav class="tabs" role="tablist" aria-label="儀表板分頁">
+        <button class="tab is-active" role="tab" id="tab-btn-bot" aria-controls="panel-bot" aria-selected="true" data-tab="bot">機器人模擬盤</button>
+        <button class="tab" role="tab" id="tab-btn-journal" aria-controls="panel-journal" aria-selected="false" data-tab="journal">我的交易日誌</button>
+      </nav>
+    </header>
+
+    <div id="banner" class="banner hidden" role="status"></div>
+
+    <main>
+      <section id="panel-bot" class="panel" role="tabpanel" aria-labelledby="tab-btn-bot"></section>
+      <section id="panel-journal" class="panel hidden" role="tabpanel" aria-labelledby="tab-btn-journal" hidden></section>
+    </main>
+
+    <footer class="footer">
+      <span>時間皆為 Asia/Taipei（UTC+8）</span>
+      <span id="strategy-label"></span>
+    </footer>
+  </div>
 </body>
 </html>
