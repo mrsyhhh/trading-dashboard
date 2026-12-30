@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-30T22:18:18+08:00",
+  "generated_at": "2026-12-30T22:27:19+08:00",
   "timezone": "Asia/Taipei",
   "meta": {
     "rate_unit": "percent (0-100)",
@@ -128,18 +128,18 @@
   },
   "journal": {
     "summary": {
-      "closed_count": 11,
-      "wins": 4,
+      "closed_count": 12,
+      "wins": 5,
       "breakeven": 3,
       "losses": 4,
-      "win_rate_excl_be": 50.0,
-      "win_rate_incl_be": 36.36,
-      "total_r": 0.34,
-      "avg_r": 0.0309,
-      "best": 1.4,
+      "win_rate_excl_be": 55.56,
+      "win_rate_incl_be": 41.67,
+      "total_r": 2.94,
+      "avg_r": 0.245,
+      "best": 2.6,
       "worst": -1.0,
-      "profit_factor": 1.131,
-      "open_count": 6,
+      "profit_factor": 2.131,
+      "open_count": 5,
       "planned_count": 1,
       "total_count": 18
     },
@@ -240,42 +240,6 @@
         "review_flags": [
           "sharp_post_sweep_rebound_to_42_07",
           "intermediate_low_31_63_at_2_10R_before_29_60_dol"
-        ]
-      },
-      {
-        "key": "14-ZECUSDT.P",
-        "id": 14,
-        "symbol": "ZECUSDT.P",
-        "alias": "ZEC",
-        "market": "Crypto Perp (ZEC, Pionex)",
-        "direction": "long",
-        "timeframe": "4H/1D/1H",
-        "session": "NYPM",
-        "entry": 794.39,
-        "sl": 743.02,
-        "tp": 972.98,
-        "tp1": 887.37,
-        "tp2": null,
-        "tp_full": null,
-        "planned_rr": 3.48,
-        "result_r": null,
-        "outcome": "open",
-        "status": "open",
-        "opened": "2026-12-29T01:06:00+08:00",
-        "closed": null,
-        "setup_notes": "美盤下午盤 1H 順勢做多：4H/大級別在 680.49 下方走出兩次區間假跌破後強勢拉回，1H 整體均線多頭排列；小級別區間（787.49–826.87）向下假跌破掃蕩後觀察，等價格重新爬回所有均線（EMA21/55/100/200）之上於 794.39 進場。SL 743.02 守下方需求灰框與 EMA200（756.96）下方；TP1 設在上方大供需區間 887.37（+1.81R）平倉一大部分並推保本（BE），尾倉目標握到 Daily DOL 972.98（3.48R）。",
-        "close_notes": null,
-        "tags": [
-          "htf_double_false_breakdown",
-          "ema_bullish_alignment",
-          "ltf_range_sweep",
-          "ema_reclaim_entry",
-          "partial_tp1_be",
-          "daily_dol_target"
-        ],
-        "review_flags": [
-          "retest_toward_ema200_757_possible_covered_by_743_sl",
-          "local_range_high_827_840_first_hurdle"
         ]
       },
       {
@@ -705,6 +669,42 @@
         ]
       },
       {
+        "key": "14-ZECUSDT.P",
+        "id": 14,
+        "symbol": "ZECUSDT.P",
+        "alias": "ZEC",
+        "market": "Crypto Perp (ZEC, Pionex)",
+        "direction": "long",
+        "timeframe": "4H/1D/1H",
+        "session": "NYPM",
+        "entry": 794.39,
+        "sl": 743.02,
+        "tp": 972.98,
+        "tp1": 887.37,
+        "tp2": null,
+        "tp_full": null,
+        "planned_rr": 3.48,
+        "result_r": 2.6,
+        "outcome": "closed_win",
+        "status": "closed",
+        "opened": "2026-12-29T01:06:00+08:00",
+        "closed": "2026-12-30T22:26:00+08:00",
+        "setup_notes": "美盤下午盤 1H 順勢做多：4H/大級別在 680.49 下方走出兩次區間假跌破後強勢拉回，1H 整體均線多頭排列；小級別區間（787.49–826.87）向下假跌破掃蕩後觀察，等價格重新爬回所有均線（EMA21/55/100/200）之上於 794.39 進場。SL 743.02 守下方需求灰框與 EMA200（756.96）下方；TP1 設在上方大供需區間 887.37（+1.81R）平倉一大部分並推保本（BE），尾倉目標握到 Daily DOL 972.98（3.48R）。",
+        "close_notes": "TP1 887.37 先平大部分並移 BE，剩餘倉位到最終目標 972.98 附近（約 1.618 延伸 989.44 下方）平倉；規劃 3.5R，實拿 2.6R。",
+        "tags": [
+          "htf_double_false_breakdown",
+          "ema_bullish_alignment",
+          "ltf_range_sweep",
+          "ema_reclaim_entry",
+          "partial_tp1_be",
+          "daily_dol_target"
+        ],
+        "review_flags": [
+          "retest_toward_ema200_757_possible_covered_by_743_sl",
+          "local_range_high_827_840_first_hurdle"
+        ]
+      },
+      {
         "key": "15-BTCUSDT",
         "id": 15,
         "symbol": "BTCUSDT",
@@ -878,12 +878,21 @@
       },
       {
         "index": 11,
+        "key": "14-ZECUSDT.P",
+        "id": 14,
+        "symbol": "ZECUSDT.P",
+        "time": "2026-12-30T22:26:00+08:00",
+        "result_r": 2.6,
+        "cumulative_r": 1.94
+      },
+      {
+        "index": 12,
         "key": "15-BTCUSDT",
         "id": 15,
         "symbol": "BTCUSDT",
         "time": "2026-12-30T10:31:00+08:00",
         "result_r": 1,
-        "cumulative_r": 0.34
+        "cumulative_r": 2.94
       }
     ],
     "stats_by_session": [
@@ -959,33 +968,33 @@
       },
       {
         "session": "NYPM",
-        "closed_count": 1,
-        "wins": 0,
+        "closed_count": 2,
+        "wins": 1,
         "breakeven": 0,
         "losses": 1,
-        "win_rate_excl_be": 0.0,
-        "win_rate_incl_be": 0.0,
-        "total_r": -1.0,
-        "avg_r": -1.0,
-        "best": -1.0,
+        "win_rate_excl_be": 50.0,
+        "win_rate_incl_be": 50.0,
+        "total_r": 1.6,
+        "avg_r": 0.8,
+        "best": 2.6,
         "worst": -1.0,
-        "profit_factor": 0.0
+        "profit_factor": 2.6
       }
     ],
     "stats_by_direction": [
       {
         "direction": "long",
-        "closed_count": 4,
-        "wins": 0,
+        "closed_count": 5,
+        "wins": 1,
         "breakeven": 1,
         "losses": 3,
-        "win_rate_excl_be": 0.0,
-        "win_rate_incl_be": 0.0,
-        "total_r": -1.6,
-        "avg_r": -0.4,
-        "best": 0.0,
+        "win_rate_excl_be": 25.0,
+        "win_rate_incl_be": 20.0,
+        "total_r": 1.0,
+        "avg_r": 0.2,
+        "best": 2.6,
         "worst": -1.0,
-        "profit_factor": 0.0
+        "profit_factor": 1.625
       },
       {
         "direction": "short",
