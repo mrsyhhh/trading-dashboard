@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-31T10:55:23+08:00",
+  "generated_at": "2026-12-31T11:07:27+08:00",
   "timezone": "Asia/Taipei",
   "meta": {
     "rate_unit": "percent (0-100)",
@@ -33,7 +33,7 @@
     "weekly_r": -1.046,
     "weekly_limit_r": null,
     "max_open": 5,
-    "last_scan": "2026-12-31T10:55:22+08:00",
+    "last_scan": "2026-12-31T11:07:26+08:00",
     "open_positions": [
       {
         "symbol": "XAU",
@@ -45,8 +45,8 @@
         "tp": 3395,
         "planned_rr": 3.5616,
         "opened_at": "2026-12-30T14:30:00+08:00",
-        "current_price": 3551.94,
-        "floating_r": 0.4288
+        "current_price": 3574.3,
+        "floating_r": -0.0176
       }
     ],
     "closed_list": [
@@ -77,31 +77,31 @@
     "market": [
       {
         "symbol": "NQ1!",
-        "price": 27558.84,
+        "price": 27595.27,
         "trend_4h": "bearish",
         "trend_1h": "bearish"
       },
       {
         "symbol": "BTC",
-        "price": 50908,
+        "price": 51000.9,
         "trend_4h": "bullish",
         "trend_1h": "bullish"
       },
       {
         "symbol": "XAU",
-        "price": 3551.94,
+        "price": 3574.3,
         "trend_4h": "bearish",
-        "trend_1h": "bearish"
+        "trend_1h": "bullish"
       },
       {
         "symbol": "XAG",
-        "price": 40.93,
+        "price": 41.76,
         "trend_4h": "bearish",
-        "trend_1h": "bearish"
+        "trend_1h": "bullish"
       },
       {
         "symbol": "HYPE",
-        "price": 68.693,
+        "price": 68.682,
         "trend_4h": "bearish",
         "trend_1h": "bullish"
       }
