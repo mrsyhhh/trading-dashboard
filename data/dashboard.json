@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-31T14:04:07+08:00",
+  "generated_at": "2026-12-31T14:08:41+08:00",
   "timezone": "Asia/Taipei",
   "meta": {
     "rate_unit": "percent (0-100)",
@@ -128,18 +128,18 @@
   },
   "journal": {
     "summary": {
-      "closed_count": 14,
+      "closed_count": 15,
       "wins": 6,
-      "breakeven": 3,
+      "breakeven": 4,
       "losses": 5,
       "win_rate_excl_be": 54.55,
-      "win_rate_incl_be": 42.86,
+      "win_rate_incl_be": 40.0,
       "total_r": 2.6,
-      "avg_r": 0.1857,
+      "avg_r": 0.1733,
       "best": 2.6,
       "worst": -1.0,
       "profit_factor": 1.828,
-      "open_count": 3,
+      "open_count": 2,
       "planned_count": 1,
       "total_count": 18
     },
@@ -169,43 +169,6 @@
         "close_notes": null,
         "tags": [],
         "review_flags": []
-      },
-      {
-        "key": "10-SOXSX/USDT",
-        "id": 10,
-        "symbol": "SOXSX/USDT",
-        "alias": "SOXS",
-        "market": "US Inverse Semi 3x ETF Perp (SOXS, Pionex)",
-        "direction": "long",
-        "timeframe": "4H/4H",
-        "session": "London",
-        "entry": 39.82,
-        "sl": 31.79,
-        "tp": 55,
-        "tp1": null,
-        "tp2": null,
-        "tp_full": null,
-        "planned_rr": 1.89,
-        "result_r": null,
-        "outcome": "open",
-        "status": "open",
-        "opened": "2026-12-28T15:43:00+08:00",
-        "closed": null,
-        "setup_notes": "倫敦盤 4H 突破進場：31.79 雙底築底後抬高低點並壓縮盤整，突破 ~39.8-40.0 頸線；疊加新聞面（川普打古巴）與早上費半疲弱選擇做多 SOXS。止損很寬守 4H 結構大底 31.79（-20.17%），目標看上方瀑布急殺真空區上緣 55.00（1.89R）。",
-        "close_notes": null,
-        "tags": [
-          "4h_breakout",
-          "double_bottom_base",
-          "news_catalyst",
-          "sox_weakness",
-          "wide_htf_sl",
-          "vacuum_above"
-        ],
-        "review_flags": [
-          "wide_sl_20pct_check_position_sizing",
-          "planned_rr_1_89_slightly_below_2R",
-          "wait_4h_close_confirmation_above_40"
-        ]
       },
       {
         "key": "12-MP",
@@ -513,6 +476,43 @@
           "sl_336_above_sweep_wick_low_324_327",
           "prior_high_360_intermediate_resistance_1_76R",
           "weekend_overnight_entry"
+        ]
+      },
+      {
+        "key": "10-SOXSX/USDT",
+        "id": 10,
+        "symbol": "SOXSX/USDT",
+        "alias": "SOXS",
+        "market": "US Inverse Semi 3x ETF Perp (SOXS, Pionex)",
+        "direction": "long",
+        "timeframe": "4H/4H",
+        "session": "London",
+        "entry": 39.82,
+        "sl": 31.79,
+        "tp": 55,
+        "tp1": null,
+        "tp2": null,
+        "tp_full": null,
+        "planned_rr": 1.89,
+        "result_r": 0,
+        "outcome": "breakeven",
+        "status": "closed",
+        "opened": "2026-12-28T15:43:00+08:00",
+        "closed": "2026-12-31T14:08:00+08:00",
+        "setup_notes": "倫敦盤 4H 突破進場：31.79 雙底築底後抬高低點並壓縮盤整，突破 ~39.8-40.0 頸線；疊加新聞面（川普打古巴）與早上費半疲弱選擇做多 SOXS。止損很寬守 4H 結構大底 31.79（-20.17%），目標看上方瀑布急殺真空區上緣 55.00（1.89R）。",
+        "close_notes": "成本價出場，0R。",
+        "tags": [
+          "4h_breakout",
+          "double_bottom_base",
+          "news_catalyst",
+          "sox_weakness",
+          "wide_htf_sl",
+          "vacuum_above"
+        ],
+        "review_flags": [
+          "wide_sl_20pct_check_position_sizing",
+          "planned_rr_1_89_slightly_below_2R",
+          "wait_4h_close_confirmation_above_40"
         ]
       },
       {
@@ -860,6 +860,15 @@
       },
       {
         "index": 9,
+        "key": "10-SOXSX/USDT",
+        "id": 10,
+        "symbol": "SOXSX/USDT",
+        "time": "2026-12-31T14:08:00+08:00",
+        "result_r": 0,
+        "cumulative_r": 0.14
+      },
+      {
+        "index": 10,
         "key": "11-MCL1!",
         "id": 11,
         "symbol": "MCL1!",
@@ -868,7 +877,7 @@
         "cumulative_r": 0.34
       },
       {
-        "index": 10,
+        "index": 11,
         "key": "13-SOXLUSDT.P",
         "id": 13,
         "symbol": "SOXLUSDT.P",
@@ -877,7 +886,7 @@
         "cumulative_r": -0.66
       },
       {
-        "index": 11,
+        "index": 12,
         "key": "14-ZECUSDT.P",
         "id": 14,
         "symbol": "ZECUSDT.P",
@@ -886,7 +895,7 @@
         "cumulative_r": 1.94
       },
       {
-        "index": 12,
+        "index": 13,
         "key": "15-BTCUSDT",
         "id": 15,
         "symbol": "BTCUSDT",
@@ -895,7 +904,7 @@
         "cumulative_r": 2.94
       },
       {
-        "index": 13,
+        "index": 14,
         "key": "16-IONQ",
         "id": 16,
         "symbol": "IONQ",
@@ -904,7 +913,7 @@
         "cumulative_r": 2.4
       },
       {
-        "index": 14,
+        "index": 15,
         "key": "17-XPTUSD",
         "id": 17,
         "symbol": "XPTUSD",
@@ -972,16 +981,16 @@
       },
       {
         "session": "London",
-        "closed_count": 3,
+        "closed_count": 4,
         "wins": 3,
-        "breakeven": 0,
+        "breakeven": 1,
         "losses": 0,
         "win_rate_excl_be": 100.0,
-        "win_rate_incl_be": 100.0,
+        "win_rate_incl_be": 75.0,
         "total_r": 1.4,
-        "avg_r": 0.4667,
+        "avg_r": 0.35,
         "best": 1.0,
-        "worst": 0.2,
+        "worst": 0.0,
         "profit_factor": null
       },
       {
@@ -1002,14 +1011,14 @@
     "stats_by_direction": [
       {
         "direction": "long",
-        "closed_count": 5,
+        "closed_count": 6,
         "wins": 1,
-        "breakeven": 1,
+        "breakeven": 2,
         "losses": 3,
         "win_rate_excl_be": 25.0,
-        "win_rate_incl_be": 20.0,
+        "win_rate_incl_be": 16.67,
         "total_r": 1.0,
-        "avg_r": 0.2,
+        "avg_r": 0.1667,
         "best": 2.6,
         "worst": -1.0,
         "profit_factor": 1.625
