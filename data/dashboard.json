@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2027-01-02T01:17:01+08:00",
+  "generated_at": "2027-01-02T01:51:12+08:00",
   "timezone": "Asia/Taipei",
   "meta": {
     "rate_unit": "percent (0-100)",
@@ -11,7 +11,7 @@
   },
   "bot": {
     "strategy": "v22_5sym_3model_NoBE",
-    "watchlist_label": "7 symbols / 3 models / NoBE",
+    "watchlist_label": "7 symbols / 3 models / NoBE + 1H fallback confirmation",
     "symbols": [
       "NQ1!",
       "BTC",
@@ -36,7 +36,7 @@
     "weekly_r": -1.046,
     "weekly_limit_r": null,
     "max_open": 7,
-    "last_scan": "2027-01-02T01:16:50+08:00",
+    "last_scan": "2027-01-02T01:51:06+08:00",
     "open_positions": [
       {
         "symbol": "XAU",
@@ -48,8 +48,8 @@
         "tp": 3395,
         "planned_rr": 3.5616,
         "opened_at": "2026-12-30T14:30:00+08:00",
-        "current_price": 3584.05,
-        "floating_r": -0.2122
+        "current_price": 3584.71,
+        "floating_r": -0.2254
       }
     ],
     "closed_list": [
@@ -80,43 +80,43 @@
     "market": [
       {
         "symbol": "NQ1!",
-        "price": 27225.91,
+        "price": 27223.91,
         "trend_4h": "bearish",
         "trend_1h": "bearish"
       },
       {
         "symbol": "BTC",
-        "price": 49367.9,
+        "price": 49251.4,
         "trend_4h": "bullish",
         "trend_1h": "bearish"
       },
       {
         "symbol": "XAU",
-        "price": 3584.05,
+        "price": 3584.71,
         "trend_4h": "bearish",
         "trend_1h": "bullish"
       },
       {
         "symbol": "XAG",
-        "price": 42.38,
+        "price": 42.37,
         "trend_4h": "bearish",
         "trend_1h": "bullish"
       },
       {
         "symbol": "HYPE",
-        "price": 73.736,
+        "price": 73.263,
         "trend_4h": "bullish",
         "trend_1h": "bullish"
       },
       {
         "symbol": "NEAR",
-        "price": 2.711,
+        "price": 2.719,
         "trend_4h": "bullish",
         "trend_1h": "bullish"
       },
       {
         "symbol": "ZEC",
-        "price": 1045.92,
+        "price": 1045.58,
         "trend_4h": "bullish",
         "trend_1h": "bearish"
       }
