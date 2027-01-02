@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2027-01-02T13:09:45+08:00",
+  "generated_at": "2027-01-02T13:59:50+08:00",
   "timezone": "Asia/Taipei",
   "meta": {
     "rate_unit": "percent (0-100)",
@@ -143,18 +143,18 @@
   },
   "journal": {
     "summary": {
-      "closed_count": 16,
+      "closed_count": 17,
       "wins": 6,
       "breakeven": 4,
-      "losses": 6,
-      "win_rate_excl_be": 50.0,
-      "win_rate_incl_be": 37.5,
-      "total_r": 2.2,
-      "avg_r": 0.1375,
+      "losses": 7,
+      "win_rate_excl_be": 46.15,
+      "win_rate_incl_be": 35.29,
+      "total_r": 1.2,
+      "avg_r": 0.0706,
       "best": 2.6,
       "worst": -1.0,
-      "profit_factor": 1.621,
-      "open_count": 2,
+      "profit_factor": 1.264,
+      "open_count": 1,
       "planned_count": 1,
       "total_count": 19
     },
@@ -192,45 +192,6 @@
         "review_flags": [
           "sharp_post_sweep_rebound_to_42_07",
           "intermediate_low_31_63_at_2_10R_before_29_60_dol"
-        ]
-      },
-      {
-        "key": "18-NEARUSDT.P",
-        "id": 18,
-        "symbol": "NEARUSDT.P",
-        "alias": "NEAR",
-        "market": "Crypto Perp (NEAR)",
-        "direction": "long",
-        "timeframe": "1H/15m",
-        "session": "Weekend",
-        "entry": 2.552,
-        "sl": 2.472,
-        "tp": 3.042,
-        "tp1": null,
-        "tp2": null,
-        "tp_full": null,
-        "planned_rr": 6.12,
-        "result_r": null,
-        "outcome": "open",
-        "status": "open",
-        "opened": "2027-01-02T11:40:00+08:00",
-        "closed": null,
-        "setup_notes": "週末 1H 做多：整體多頭結構未因戰爭消息而被破壞，且回踩了原本頂底轉換的支撐壓力訂單塊，等到15分鐘級別出現內部流動性掃並給出好的反應我才進場，偏左側單，不過高盈虧比。圖上約 2.52 的內部低點標有 Sweep。進場 2.552、SL 2.472、TP 3.042（6.12R）。",
-        "close_notes": null,
-        "tags": [
-          "weekend",
-          "htf_uptrend",
-          "sr_flip",
-          "ob_retest",
-          "internal_liquidity_sweep",
-          "15m_reaction",
-          "left_side_entry",
-          "high_rr"
-        ],
-        "review_flags": [
-          "weekend_entry",
-          "left_side_entry",
-          "war_news"
         ]
       }
     ],
@@ -794,6 +755,45 @@
           "sl_below_sweep_wick_high_~1450",
           "1437_60_level_just_above_sl"
         ]
+      },
+      {
+        "key": "18-NEARUSDT.P",
+        "id": 18,
+        "symbol": "NEARUSDT.P",
+        "alias": "NEAR",
+        "market": "Crypto Perp (NEAR)",
+        "direction": "long",
+        "timeframe": "1H/15m",
+        "session": "Weekend",
+        "entry": 2.552,
+        "sl": 2.472,
+        "tp": 3.042,
+        "tp1": null,
+        "tp2": null,
+        "tp_full": null,
+        "planned_rr": 6.12,
+        "result_r": -1,
+        "outcome": "loss",
+        "status": "closed",
+        "opened": "2027-01-02T11:40:00+08:00",
+        "closed": null,
+        "setup_notes": "週末 1H 做多：整體多頭結構未因戰爭消息而被破壞，且回踩了原本頂底轉換的支撐壓力訂單塊，等到15分鐘級別出現內部流動性掃並給出好的反應我才進場，偏左側單，不過高盈虧比。圖上約 2.52 的內部低點標有 Sweep。進場 2.552、SL 2.472、TP 3.042（6.12R）。",
+        "close_notes": null,
+        "tags": [
+          "weekend",
+          "htf_uptrend",
+          "sr_flip",
+          "ob_retest",
+          "internal_liquidity_sweep",
+          "15m_reaction",
+          "left_side_entry",
+          "high_rr"
+        ],
+        "review_flags": [
+          "weekend_entry",
+          "left_side_entry",
+          "war_news"
+        ]
       }
     ],
     "planned": [
@@ -983,6 +983,15 @@
         "time": "2026-12-31T02:32:00+08:00",
         "result_r": 0.2,
         "cumulative_r": 2.2
+      },
+      {
+        "index": 17,
+        "key": "18-NEARUSDT.P",
+        "id": 18,
+        "symbol": "NEARUSDT.P",
+        "time": "2027-01-02T11:40:00+08:00",
+        "result_r": -1,
+        "cumulative_r": 1.2
       }
     ],
     "stats_by_session": [
@@ -1069,22 +1078,36 @@
         "best": 2.6,
         "worst": -1.0,
         "profit_factor": 1.688
+      },
+      {
+        "session": "Weekend",
+        "closed_count": 1,
+        "wins": 0,
+        "breakeven": 0,
+        "losses": 1,
+        "win_rate_excl_be": 0.0,
+        "win_rate_incl_be": 0.0,
+        "total_r": -1.0,
+        "avg_r": -1.0,
+        "best": -1.0,
+        "worst": -1.0,
+        "profit_factor": 0.0
       }
     ],
     "stats_by_direction": [
       {
         "direction": "long",
-        "closed_count": 7,
+        "closed_count": 8,
         "wins": 1,
         "breakeven": 2,
-        "losses": 4,
-        "win_rate_excl_be": 20.0,
-        "win_rate_incl_be": 14.29,
-        "total_r": 0.6,
-        "avg_r": 0.0857,
+        "losses": 5,
+        "win_rate_excl_be": 16.67,
+        "win_rate_incl_be": 12.5,
+        "total_r": -0.4,
+        "avg_r": -0.05,
         "best": 2.6,
         "worst": -1.0,
-        "profit_factor": 1.3
+        "profit_factor": 0.867
       },
       {
         "direction": "short",
