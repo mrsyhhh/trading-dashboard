@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2027-01-02T01:51:12+08:00",
+  "generated_at": "2027-01-02T11:44:24+08:00",
   "timezone": "Asia/Taipei",
   "meta": {
     "rate_unit": "percent (0-100)",
@@ -154,9 +154,9 @@
       "best": 2.6,
       "worst": -1.0,
       "profit_factor": 1.828,
-      "open_count": 2,
+      "open_count": 3,
       "planned_count": 1,
-      "total_count": 18
+      "total_count": 19
     },
     "open": [
       {
@@ -218,6 +218,45 @@
         "review_flags": [
           "sharp_post_sweep_rebound_to_42_07",
           "intermediate_low_31_63_at_2_10R_before_29_60_dol"
+        ]
+      },
+      {
+        "key": "18-NEARUSDT.P",
+        "id": 18,
+        "symbol": "NEARUSDT.P",
+        "alias": "NEAR",
+        "market": "Crypto Perp (NEAR)",
+        "direction": "long",
+        "timeframe": "1H/15m",
+        "session": "Weekend",
+        "entry": 2.552,
+        "sl": 2.472,
+        "tp": 3.042,
+        "tp1": null,
+        "tp2": null,
+        "tp_full": null,
+        "planned_rr": 6.12,
+        "result_r": null,
+        "outcome": "open",
+        "status": "open",
+        "opened": "2027-01-02T11:40:00+08:00",
+        "closed": null,
+        "setup_notes": "週末 1H 做多：整體多頭結構未因戰爭消息而被破壞，且回踩了原本頂底轉換的支撐壓力訂單塊，等到15分鐘級別出現內部流動性掃並給出好的反應我才進場，偏左側單，不過高盈虧比。圖上約 2.52 的內部低點標有 Sweep。進場 2.552、SL 2.472、TP 3.042（6.12R）。",
+        "close_notes": null,
+        "tags": [
+          "weekend",
+          "htf_uptrend",
+          "sr_flip",
+          "ob_retest",
+          "internal_liquidity_sweep",
+          "15m_reaction",
+          "left_side_entry",
+          "high_rr"
+        ],
+        "review_flags": [
+          "weekend_entry",
+          "left_side_entry",
+          "war_news"
         ]
       }
     ],
