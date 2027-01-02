@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2027-01-02T11:44:24+08:00",
+  "generated_at": "2027-01-02T13:09:45+08:00",
   "timezone": "Asia/Taipei",
   "meta": {
     "rate_unit": "percent (0-100)",
@@ -143,48 +143,22 @@
   },
   "journal": {
     "summary": {
-      "closed_count": 15,
+      "closed_count": 16,
       "wins": 6,
       "breakeven": 4,
-      "losses": 5,
-      "win_rate_excl_be": 54.55,
-      "win_rate_incl_be": 40.0,
-      "total_r": 2.6,
-      "avg_r": 0.1733,
+      "losses": 6,
+      "win_rate_excl_be": 50.0,
+      "win_rate_incl_be": 37.5,
+      "total_r": 2.2,
+      "avg_r": 0.1375,
       "best": 2.6,
       "worst": -1.0,
-      "profit_factor": 1.828,
-      "open_count": 3,
+      "profit_factor": 1.621,
+      "open_count": 2,
       "planned_count": 1,
       "total_count": 19
     },
     "open": [
-      {
-        "key": "6-APP",
-        "id": 6,
-        "symbol": "APP",
-        "alias": null,
-        "market": null,
-        "direction": "long",
-        "timeframe": "4H/15m",
-        "session": "NY",
-        "entry": 499.95,
-        "sl": 470.5,
-        "tp": 728.64,
-        "tp1": 567.59,
-        "tp2": 611.46,
-        "tp_full": 728.64,
-        "planned_rr": 7.8,
-        "result_r": null,
-        "outcome": "open",
-        "status": "open",
-        "opened": "2026-12-24T00:13:00+08:00",
-        "closed": null,
-        "setup_notes": "偏左側進場；4H 上升楔形突破強勢，進場位於 4H 大級別壓力區間內，15m 進場點位偏高（下方有 15m OB ~478-483），但止損設在 470.50 結構低點給得夠寬。",
-        "close_notes": null,
-        "tags": [],
-        "review_flags": []
-      },
       {
         "key": "12-MP",
         "id": 12,
@@ -432,6 +406,32 @@
           "double_bottom_at_137_25_red_support",
           "mfe_reached_1_4_to_1_5R_before_be"
         ]
+      },
+      {
+        "key": "6-APP",
+        "id": 6,
+        "symbol": "APP",
+        "alias": null,
+        "market": null,
+        "direction": "long",
+        "timeframe": "4H/15m",
+        "session": "NY",
+        "entry": 499.95,
+        "sl": 470.5,
+        "tp": 728.64,
+        "tp1": 567.59,
+        "tp2": 611.46,
+        "tp_full": 728.64,
+        "planned_rr": 7.8,
+        "result_r": -0.4,
+        "outcome": "loss",
+        "status": "closed",
+        "opened": "2026-12-24T00:13:00+08:00",
+        "closed": null,
+        "setup_notes": "偏左側進場；4H 上升楔形突破強勢，進場位於 4H 大級別壓力區間內，15m 進場點位偏高（下方有 15m OB ~478-483），但止損設在 470.50 結構低點給得夠寬。",
+        "close_notes": null,
+        "tags": [],
+        "review_flags": []
       },
       {
         "key": "7-SKHXUSDT.P",
@@ -887,93 +887,102 @@
       },
       {
         "index": 6,
+        "key": "6-APP",
+        "id": 6,
+        "symbol": "APP",
+        "time": "2026-12-24T00:13:00+08:00",
+        "result_r": -0.4,
+        "cumulative_r": 0.84
+      },
+      {
+        "index": 7,
         "key": "7-SKHXUSDT.P",
         "id": 7,
         "symbol": "SKHXUSDT.P",
         "time": "2026-12-24T12:23:00+08:00",
         "result_r": 0,
-        "cumulative_r": 1.24
+        "cumulative_r": 0.84
       },
       {
-        "index": 7,
+        "index": 8,
         "key": "8-SOXLUSDT.P",
         "id": 8,
         "symbol": "SOXLUSDT.P",
         "time": "2026-12-28T10:08:00+08:00",
         "result_r": -1,
-        "cumulative_r": 0.24
+        "cumulative_r": -0.16
       },
       {
-        "index": 8,
+        "index": 9,
         "key": "9-AAPL",
         "id": 9,
         "symbol": "AAPL",
         "time": "2026-12-29T21:10:00+08:00",
         "result_r": -0.1,
-        "cumulative_r": 0.14
+        "cumulative_r": -0.26
       },
       {
-        "index": 9,
+        "index": 10,
         "key": "10-SOXSX/USDT",
         "id": 10,
         "symbol": "SOXSX/USDT",
         "time": "2026-12-31T14:08:00+08:00",
         "result_r": 0,
-        "cumulative_r": 0.14
+        "cumulative_r": -0.26
       },
       {
-        "index": 10,
+        "index": 11,
         "key": "11-MCL1!",
         "id": 11,
         "symbol": "MCL1!",
         "time": "2026-12-29T13:44:00+08:00",
         "result_r": 0.2,
-        "cumulative_r": 0.34
+        "cumulative_r": -0.06
       },
       {
-        "index": 11,
+        "index": 12,
         "key": "13-SOXLUSDT.P",
         "id": 13,
         "symbol": "SOXLUSDT.P",
         "time": "2026-12-29T08:58:00+08:00",
         "result_r": -1,
-        "cumulative_r": -0.66
+        "cumulative_r": -1.06
       },
       {
-        "index": 12,
+        "index": 13,
         "key": "14-ZECUSDT.P",
         "id": 14,
         "symbol": "ZECUSDT.P",
         "time": "2026-12-30T22:26:00+08:00",
         "result_r": 2.6,
-        "cumulative_r": 1.94
+        "cumulative_r": 1.54
       },
       {
-        "index": 13,
+        "index": 14,
         "key": "15-BTCUSDT",
         "id": 15,
         "symbol": "BTCUSDT",
         "time": "2026-12-30T10:31:00+08:00",
         "result_r": 1,
-        "cumulative_r": 2.94
+        "cumulative_r": 2.54
       },
       {
-        "index": 14,
+        "index": 15,
         "key": "16-IONQ",
         "id": 16,
         "symbol": "IONQ",
         "time": "2026-12-31T01:05:00+08:00",
         "result_r": -0.54,
-        "cumulative_r": 2.4
+        "cumulative_r": 2.0
       },
       {
-        "index": 15,
+        "index": 16,
         "key": "17-XPTUSD",
         "id": 17,
         "symbol": "XPTUSD",
         "time": "2026-12-31T02:32:00+08:00",
         "result_r": 0.2,
-        "cumulative_r": 2.6
+        "cumulative_r": 2.2
       }
     ],
     "stats_by_session": [
@@ -993,17 +1002,17 @@
       },
       {
         "session": "NY",
-        "closed_count": 3,
+        "closed_count": 4,
         "wins": 2,
         "breakeven": 1,
-        "losses": 0,
-        "win_rate_excl_be": 100.0,
-        "win_rate_incl_be": 66.67,
-        "total_r": 1.74,
-        "avg_r": 0.58,
+        "losses": 1,
+        "win_rate_excl_be": 66.67,
+        "win_rate_incl_be": 50.0,
+        "total_r": 1.34,
+        "avg_r": 0.335,
         "best": 1.4,
-        "worst": 0.0,
-        "profit_factor": null
+        "worst": -0.4,
+        "profit_factor": 4.35
       },
       {
         "session": "Asia",
@@ -1065,17 +1074,17 @@
     "stats_by_direction": [
       {
         "direction": "long",
-        "closed_count": 6,
+        "closed_count": 7,
         "wins": 1,
         "breakeven": 2,
-        "losses": 3,
-        "win_rate_excl_be": 25.0,
-        "win_rate_incl_be": 16.67,
-        "total_r": 1.0,
-        "avg_r": 0.1667,
+        "losses": 4,
+        "win_rate_excl_be": 20.0,
+        "win_rate_incl_be": 14.29,
+        "total_r": 0.6,
+        "avg_r": 0.0857,
         "best": 2.6,
         "worst": -1.0,
-        "profit_factor": 1.625
+        "profit_factor": 1.3
       },
       {
         "direction": "short",
